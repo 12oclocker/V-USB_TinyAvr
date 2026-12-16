@@ -1,3 +1,18 @@
+-------------------------------------------
+-------------------------------------------
+# ⚠️ Notice, this project has moved to V-USB-X
+> **Notice:** This project has moved to [V-USB-X](https://github.com/12oclocker/V-USB-X).
+>
+> [!NOTICE]
+> This repository has been superseded by V-USB-X for modern AVR MCUs.
+> It is no longer recommended to use this projects code.
+> Please update your bookmarks and dependencies.
+>
+> 
+-------------------------------------------
+-------------------------------------------
+
+
 # V-USB_TinyAvr
 V-USB variant with added compatability for TinyAvr0 TinyAvr1 series
 
